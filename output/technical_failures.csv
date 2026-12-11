@@ -13,6 +13,7 @@ ADVAIT.NS,insufficient or invalid OHLCV
 ADVIKCA.NS,insufficient or invalid OHLCV
 AEPL.NS,insufficient or invalid OHLCV
 AEROPLANE.NS,insufficient or invalid OHLCV
+AGASTYAEN.NS,insufficient or invalid OHLCV
 AGL.NS,insufficient or invalid OHLCV
 AGOL.NS,insufficient or invalid OHLCV
 AKCAPIT.NS,insufficient or invalid OHLCV
@@ -65,7 +66,6 @@ BNALTD.NS,insufficient or invalid OHLCV
 BONDADA.NS,insufficient or invalid OHLCV
 BONFIG.NS,insufficient or invalid OHLCV
 BONLON.NS,insufficient or invalid OHLCV
-BONLON-RE.NS,insufficient or invalid OHLCV
 BPLPHARMA.NS,insufficient or invalid OHLCV
 BRAHMINFRA.NS,insufficient or invalid OHLCV
 BRAHMVIRAT.NS,insufficient or invalid OHLCV
@@ -136,7 +136,6 @@ GRAVISSHO.NS,insufficient or invalid OHLCV
 GSPCROP.NS,insufficient or invalid OHLCV
 GSPLTRANS.NS,insufficient or invalid OHLCV
 GYFTR.NS,insufficient or invalid OHLCV
-HALDER.NS,insufficient or invalid OHLCV
 HALDYNGL.NS,insufficient or invalid OHLCV
 HAMPTON.NS,insufficient or invalid OHLCV
 HAWKINCOOK.NS,insufficient or invalid OHLCV
@@ -160,6 +159,7 @@ INDOMIM.NS,insufficient or invalid OHLCV
 INDPRUD.NS,insufficient or invalid OHLCV
 INDTONER.NS,insufficient or invalid OHLCV
 INNOVISION.NS,insufficient or invalid OHLCV
+INTEGRIS.NS,insufficient or invalid OHLCV
 INVPRECQ.NS,insufficient or invalid OHLCV
 IPRINGLTD.NS,insufficient or invalid OHLCV
 ISTLTD.NS,insufficient or invalid OHLCV
@@ -364,11 +364,14 @@ TERAI.NS,insufficient or invalid OHLCV
 TGVSL.NS,insufficient or invalid OHLCV
 THACKER.NS,insufficient or invalid OHLCV
 THAKDEV.NS,insufficient or invalid OHLCV
+TIERAMET.NS,insufficient or invalid OHLCV
 TIMEX.NS,insufficient or invalid OHLCV
+TMCINDIA.NS,insufficient or invalid OHLCV
 TONBO.NS,insufficient or invalid OHLCV
 TOYAMSL.NS,insufficient or invalid OHLCV
 TRANSCOR.NS,insufficient or invalid OHLCV
 TRANSPEK.NS,insufficient or invalid OHLCV
+TRAVELPLUS.NS,insufficient or invalid OHLCV
 TRITONV.NS,insufficient or invalid OHLCV
 TRIVENIPT.NS,insufficient or invalid OHLCV
 TURTLEMINT.NS,insufficient or invalid OHLCV
