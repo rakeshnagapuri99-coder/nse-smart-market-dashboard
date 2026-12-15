@@ -1,7 +1,6 @@
 Yahoo_Symbol,Reason
 3BBLACKBIO.NS,insufficient or invalid OHLCV
 AARNAV.NS,insufficient or invalid OHLCV
-AARTISURF.NS,insufficient or invalid OHLCV
 AASTHA.NS,insufficient or invalid OHLCV
 ABANSENT.NS,insufficient or invalid OHLCV
 ABMKNO.NS,insufficient or invalid OHLCV
@@ -10,17 +9,16 @@ ACGL.NS,insufficient or invalid OHLCV
 ACSTECH.NS,insufficient or invalid OHLCV
 ADDIND.NS,insufficient or invalid OHLCV
 ADROITIND.NS,insufficient or invalid OHLCV
-ADVAIT.NS,insufficient or invalid OHLCV
 ADVIKCA.NS,insufficient or invalid OHLCV
 AEPL.NS,insufficient or invalid OHLCV
 AEROPLANE.NS,insufficient or invalid OHLCV
+AGASTYAEN.NS,insufficient or invalid OHLCV
 AGL.NS,insufficient or invalid OHLCV
 AGOL.NS,insufficient or invalid OHLCV
 AKCAPIT.NS,insufficient or invalid OHLCV
 ALFREDHE.NS,insufficient or invalid OHLCV
 ALPINETEX.NS,insufficient or invalid OHLCV
 ALUFLUOR.NS,insufficient or invalid OHLCV
-AMAGI.NS,insufficient or invalid OHLCV
 AMAL.NS,insufficient or invalid OHLCV
 AMARJOTHI.NS,insufficient or invalid OHLCV
 AMBALALSA.NS,insufficient or invalid OHLCV
@@ -135,6 +133,7 @@ GRAUWEIL.NS,insufficient or invalid OHLCV
 GRAVISSHO.NS,insufficient or invalid OHLCV
 GSPCROP.NS,insufficient or invalid OHLCV
 GSPLTRANS.NS,insufficient or invalid OHLCV
+GUJVICTORY.NS,insufficient or invalid OHLCV
 GYFTR.NS,insufficient or invalid OHLCV
 HALDYNGL.NS,insufficient or invalid OHLCV
 HAMPTON.NS,insufficient or invalid OHLCV
@@ -217,11 +216,13 @@ MARSONS.NS,insufficient or invalid OHLCV
 MATANGI.NS,insufficient or invalid OHLCV
 MCCHRLS-B.NS,insufficient or invalid OHLCV
 MEDICAPQ.NS,insufficient or invalid OHLCV
+MEHTAHITEC.NS,insufficient or invalid OHLCV
 MENNPIS.NS,insufficient or invalid OHLCV
 MERCANTILE.NS,insufficient or invalid OHLCV
 MERCURYEV.NS,insufficient or invalid OHLCV
 METROGLOBL.NS,insufficient or invalid OHLCV
 MIIL.NS,insufficient or invalid OHLCV
+MILEGEARS.NS,insufficient or invalid OHLCV
 MILKYMIST.NS,insufficient or invalid OHLCV
 MINALIND.NS,insufficient or invalid OHLCV
 MITSU.NS,insufficient or invalid OHLCV
@@ -356,6 +357,7 @@ SYMBIOTEC.NS,insufficient or invalid OHLCV
 TAALTECH.NS,insufficient or invalid OHLCV
 TAMBOLIIN.NS,insufficient or invalid OHLCV
 TANAA.NS,insufficient or invalid OHLCV
+TANFACIND.NS,insufficient or invalid OHLCV
 TCC.NS,insufficient or invalid OHLCV
 TECHNOCRAF.NS,insufficient or invalid OHLCV
 TECHNVISN.NS,insufficient or invalid OHLCV
